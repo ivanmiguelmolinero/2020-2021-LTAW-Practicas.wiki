@@ -17,7 +17,7 @@ Por hacer (ESPECIFICACIONES):
 * [Portada](#Portada)
 * [Sobre mí](#sobre-m%C3%AD)
 * [Descripción técnica de mi equipo](#descripci%C3%B3n-t%C3%A9cnica-de-mi-equipo)
-* Enlaces
+* [Enlaces](#Enlaces)
 * Licencia
 
 ## Sobre mí 
@@ -46,4 +46,10 @@ Por hacer (ESPECIFICACIONES):
 
 ## Enlaces
 
-[Información sobre mi grado](https://www.urjc.es/universidad/calidad/637-ingenieria-en-sistemas-audiovisuales-y-multimedia)
+[Grado en Ingeniería en Sistemas Audiovisuales y Multimedia](https://www.urjc.es/universidad/calidad/637-ingenieria-en-sistemas-audiovisuales-y-multimedia)
+
+[Mi equipo](https://www.pccomponentes.com/acer-predator-helios-300-ph315-51-53mz-intel-core-i5-8300h-8gb-1tb-gf-gtx1060-156)
+
+[URJC](https://www.urjc.es)
+
+[Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
