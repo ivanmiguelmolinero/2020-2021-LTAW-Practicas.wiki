@@ -21,3 +21,19 @@ Por hacer (ESPECIFICACIONES):
 * Licencia
 
 ## Sobre mí 
+
+* *Datos personales*
+  * **Nombre:** Iván
+  * **Apellidos:** Miguel Molinero
+  * **Estudios completados:** Bachillerato de Ciencias Sociales
+  * **Estudios en progreso:** Ingeniería en Sistemas Audiovisuales y Multimedia
+  * **Aficiones:** Programación
+
+* *Otras prácticas de otras asignaturas*
+  * [**Gráficos y visualización en 3D**](https://github.com/ivanmiguelmolinero/3D-Practica-Final)
+  * [**Construcción de Servicios y Aplicaciones Audiovisuales en Internet**](https://github.com/ivanmiguelmolinero/2018-19-CSAAI-Pong) 
+
+* Puedes encontrarme en:
+  * [**Twitter**](https://twitter.com/IvanMM7)
+  * [**Instagram**](https://www.instagram.com/ivan_22_11_97/)
+  * [**GitHub**](https://github.com/ivanmiguelmolinero)
