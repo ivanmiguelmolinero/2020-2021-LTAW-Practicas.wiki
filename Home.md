@@ -11,3 +11,13 @@ Por hacer (ESPECIFICACIONES):
 # Portada
 
 ![](https://github.com/ivanmiguelmolinero/2020-2021-LTAW-Practicas/raw/main/P0/t%C3%ADtulo.png)
+
+## Índice
+
+* [Portada](#Portada)
+* Sobre mí
+* Descripción de mi equipo
+* Enlaces
+* Licencia
+
+## Sobre mí 
