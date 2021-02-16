@@ -5,7 +5,7 @@ Por hacer (ESPECIFICACIONES):
 * Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
 * Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
 * Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
-* Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
+* Enlaces: Recopilación de enlaces externos que consideres importantes, relacionados con la información contenida en esta página principal
 * Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
 
 # Portada
@@ -15,8 +15,8 @@ Por hacer (ESPECIFICACIONES):
 ## Índice
 
 * [Portada](#Portada)
-* Sobre mí
-* Descripción de mi equipo
+* [Sobre mí](#sobre-m%C3%AD)
+* [Descripción técnica de mi equipo](#descripci%C3%B3n-t%C3%A9cnica-de-mi-equipo)
 * Enlaces
 * Licencia
 
@@ -37,3 +37,13 @@ Por hacer (ESPECIFICACIONES):
   * [**Twitter**](https://twitter.com/IvanMM7)
   * [**Instagram**](https://www.instagram.com/ivan_22_11_97/)
   * [**GitHub**](https://github.com/ivanmiguelmolinero)
+
+## Descripción técnica de mi equipo
+
+|     Descripción    | Marca | Modelo | Procesador | Memoria RAM | Tarjeta gráfica |
+|---------|-------|------|------|------|----------|
+|  Mi equipo |   Acer   |   Predator PH315-51 |   Intel Core i5 @2.3GHz (8 CPUs)  |  8 GB   |   NVIDIA GeForce GTX 1060 |
+
+## Enlaces
+
+[Información sobre mi grado](https://www.urjc.es/universidad/calidad/637-ingenieria-en-sistemas-audiovisuales-y-multimedia)
