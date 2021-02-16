@@ -31,9 +31,9 @@
 
 ## Descripción técnica de mi equipo
 
-|     Descripción    | Marca | Modelo | Procesador | Memoria RAM | Tarjeta gráfica |
-|---------|-------|------|------|------|----------|
-|  Mi equipo |   Acer   |   Predator PH315-51 |   Intel Core i5 @2.3GHz (8 CPUs)  |  8 GB   |   NVIDIA GeForce GTX 1060 |
+|     Descripción    | Marca | Modelo | Procesador | Memoria RAM | Tarjeta gráfica | Sistema operativo |
+|---------|-------|------|------|------|----------|---------|
+|  Mi equipo |   Acer   |   Predator PH315-51 |   Intel Core i5 @2.3GHz (8 CPUs)  |  8 GB   |   NVIDIA GeForce GTX 1060 | Windows 10 Home 64 bits
 
 ## Enlaces
 
