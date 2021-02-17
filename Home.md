@@ -1,6 +1,6 @@
 # Portada
 
-![](https://github.com/ivanmiguelmolinero/2020-2021-LTAW-Practicas/raw/main/P0/t%C3%ADtulo.png)
+![](https://github.com/ivanmiguelmolinero/2020-2021-LTAW-Practicas/raw/main/P0/wiki/t%C3%ADtulo.png)
 
 ## Índice
 
@@ -47,7 +47,7 @@
 
 ## Licencia
 
-![](https://github.com/ivanmiguelmolinero/2020-2021-LTAW-Practicas/raw/main/P0/CC-BY-SA.png)
+![](https://github.com/ivanmiguelmolinero/2020-2021-LTAW-Practicas/raw/main/P0/wiki/CC-BY-SA.png)
 
 ## Créditos
 
