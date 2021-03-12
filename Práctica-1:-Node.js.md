@@ -36,7 +36,7 @@ Para la reproducción de los diferentes sonidos se debe habilitar el permiso par
 
 ## Autor
 
-[Iván Miguel Molinero](https://github.com/ivanmiguelmolinero)
+*[Iván Miguel Molinero](https://github.com/ivanmiguelmolinero)
 
 ## Licencia
 
