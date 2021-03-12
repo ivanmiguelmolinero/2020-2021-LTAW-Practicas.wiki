@@ -32,6 +32,10 @@ Se han añadido diversas funcionalidades extra con los diferentes ficheros _js_:
 
 Para la reproducción de los diferentes sonidos se debe habilitar el permiso para la reproducción de sonidos en páginas web en _Firefox_ y hacer _click_ en cualquier parte de la tienda antes en _Google Chrome_ debido a su política de _autoplay_.
 
+## Autor
+
+![Iván Miguel Molinero](https://github.com/ivanmiguelmolinero)
+
 ## Licencia
 
 ![](https://github.com/ivanmiguelmolinero/2020-2021-LTAW-Practicas/raw/main/P0/wiki/CC-BY-SA.png)
