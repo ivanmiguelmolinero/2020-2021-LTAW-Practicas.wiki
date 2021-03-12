@@ -4,7 +4,7 @@
 
 ## Índice
 
-* [Star Shop](#Star-Shop:-Tu-tienda-galactica-de-confianza)
+* [Star Shop](#Star-Shop-Tu-tienda-galactica-de-confianza)
 * [Puesta en marcha](#Puesta-en-marcha)
 * [Funcionamiento](#Funcionamiento)
 
