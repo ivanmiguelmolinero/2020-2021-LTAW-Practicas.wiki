@@ -2,7 +2,7 @@
 
 ## Documentación
 
-* Práctica 1
+* [Práctica 1: Node.js](https://github.com/ivanmiguelmolinero/2020-2021-LTAW-Practicas/wiki/Práctica-1:-Node.js)
 * Práctica 2
 * Práctica 3
 * Práctica 4
