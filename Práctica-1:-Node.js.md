@@ -6,7 +6,10 @@
 
 * [Star Shop](#Star-Shop:-Tu-tienda-galáctica-de-confianza)
 * [Puesta en marcha](#Puesta-en-marcha)
+* [Funcionamiento](#Funcionamiento)
 
 ## Puesta en marcha
 
-Para iniciar el servidor, basta con ejecutar la orden `node tienda.js` en un terminal situado en la carpeta P1 y acceder a _localhost:9000_ en un navegador
+Para iniciar el servidor, basta con ejecutar la orden `node tienda.js` en un terminal situado en la carpeta P1 y acceder a _localhost:9000_ en un navegador.
+
+## 
