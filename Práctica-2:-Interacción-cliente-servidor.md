@@ -4,7 +4,7 @@
 
 ## Índice
 
-* [Star Shop](#Pr%C3%A1ctica-2:-Interacci%C3%B3n-cliente-servidor#star-shop-ahora-puedes-realizar-pedidos)
+* [Star Shop](#star-shop-ahora-puedes-realizar-pedidos)
 * [Puesta en marcha](#Puesta-en-marcha)
 * [Funcionamiento](#Funcionamiento)
 * [Extras](#Extras)
