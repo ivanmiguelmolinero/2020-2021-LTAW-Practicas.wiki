@@ -9,6 +9,8 @@ Para iniciar el servidor, basta con ejecutar la orden `node tienda.js` en un ter
 
 ## Novedades respecto a la práctica 1
 
+### Cookies y formularios
+
 Se ha añadido la función de añadir productos al carrito e iniciar sesión mediante el uso de cookies y formularios.
 Para iniciar sesión, el cliente lanza una petición _GET_ con su usuario y su nombre real como parámetros. Cuando el usuario inicia sesión con una cuenta válida, el servidor le manda una cookie `user=nombre de usuario` que hará que la página le reconozca:
 
@@ -21,6 +23,8 @@ Para añadir productos al carrito, basta con pulsar el botón de _comprar_ que a
 Finalmente, para completar el pedido, basta con pulsar el carrito de la parte superior derecha e introducir una dirección de envío y el número de tarjeta de crédito. Una vez hecho esto, el servidor leerá nuestros datos gracias a las cookies que le manda el cliente y nos aparecerá una ventana informándonos de que el pedido se ha realizado con éxito:
 
 ![](https://github.com/ivanmiguelmolinero/2020-2021-LTAW-Practicas/blob/69cb8ee5fb8975d6dd07d811faac52542246a2cc/P2/wiki/pedidorealizado.PNG)
+
+### AJAX
 
 Por último, se ha añadido una barra de búsqueda que basa su funcionalidad en AJAX. Cada vez que el usuario introduce una tecla en dicha barra, el JavaScript de la página manda una petición con lo introducido por el usuario como parámetro. Si coincide con el inicio del nombre de algún producto disponible en la tienda, el servidor mandará un fichero JSON con el nombre de ese producto y aparecerá como sugerencia debajo de la barra de búsqueda:
 
