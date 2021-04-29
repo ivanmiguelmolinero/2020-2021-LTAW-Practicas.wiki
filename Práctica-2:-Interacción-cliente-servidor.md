@@ -46,7 +46,7 @@ Si el usuario pulsa `ENTER` o pulsa en la lupa y su búsqueda coincide con algú
 
 ## Extras
 
-Como extra se ha añadido el recuento del número de unidades que se compra de cada producto a la hora de realizar el pedido, así como, el diseño mediante CSS de las páginas añadidas respecto a la práctica 1.
+Como extra se ha añadido el recuento del número de unidades que se compra de cada producto a la hora de realizar el pedido, así como el diseño mediante CSS de las páginas añadidas respecto a la práctica 1.
 
 ## Aclaraciones
 
