@@ -2,6 +2,14 @@
 
 ![](https://github.com/ivanmiguelmolinero/2020-2021-LTAW-Practicas/blob/ebc8c5d609f14848bd631cc9a308baf9797c97b9/P1/wiki/paginaprincipal.PNG)
 
+* [Star Shop](#Star-Shop-Tu-tienda-galáctica-de-confianza)
+* [Puesta en marcha](#Puesta-en-marcha)
+* [Funcionamiento](#Funcionamiento)
+* [Extras](#Extras)
+* [Aclaraciones](#Aclaraciones)
+* [Autor](#Autor)
+* [Licencia](#Licencia)
+
 
 ## Puesta en marcha
 
