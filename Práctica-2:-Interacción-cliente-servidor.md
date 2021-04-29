@@ -29,3 +29,21 @@ Finalmente, para completar el pedido, basta con pulsar el carrito de la parte su
 Por último, se ha añadido una barra de búsqueda que basa su funcionalidad en AJAX. Cada vez que el usuario introduce una tecla en dicha barra, el JavaScript de la página manda una petición con lo introducido por el usuario como parámetro. Si coincide con el inicio del nombre de algún producto disponible en la tienda, el servidor mandará un fichero JSON con el nombre de ese producto y aparecerá como sugerencia debajo de la barra de búsqueda:
 
 ![](https://github.com/ivanmiguelmolinero/2020-2021-LTAW-Practicas/blob/343273b2e4c8fb43c4c4947c080d7efeb8acddce/P2/wiki/barrabusqueda.PNG)
+
+Si el usuario pulsa `ENTER` o pulsa en la lupa y su búsqueda coincide con algún producto, se le redirigirá a la página de ese producto. Si, por el contrario, no coincide con ningún producto, le aparecerá la página de error.
+
+## Extras
+
+Como extra se ha añadido el recuento del número de unidades que se compra de cada producto a la hora de realizar el pedido, así como, el diseño mediante CSS de las páginas añadidas respecto a la práctica 1.
+
+## Aclaraciones
+
+Para la reproducción de los diferentes sonidos se debe habilitar el permiso para la reproducción de sonidos en páginas web en _Firefox_ y hacer _click_ en cualquier parte de la tienda antes en _Google Chrome_ debido a su política de _autoplay_.
+
+## Autor
+
+* [Iván Miguel Molinero](https://github.com/ivanmiguelmolinero)
+
+## Licencia
+
+![](https://github.com/ivanmiguelmolinero/2020-2021-LTAW-Practicas/raw/main/P0/wiki/CC-BY-SA.png)
