@@ -11,4 +11,4 @@ Para iniciar el servidor, basta con ejecutar la orden `node tienda.js` en un ter
 
 Se ha añadido la función de añadir productos al carrito e iniciar sesión mediante el uso de cookies. Cuando el usuario inicia sesión con una cuenta válida, el servidor le manda una cookie `user=nombre de usuario` que hará que la página le reconozca:
 
-![](https://github.com/ivanmiguelmolinero/2020-2021-LTAW-Practicas/blob/ebc8c5d609f14848bd631cc9a308baf9797c97b9/P1/wiki/sesioniniciada.PNG)
+![](P2/wiki/sesioniniciada.PNG)
