@@ -1,6 +1,6 @@
 # Star Shop: ¡Ahora puedes realizar pedidos!
 
-![](https://github.com/ivanmiguelmolinero/2020-2021-LTAW-Practicas/blob/ebc8c5d609f14848bd631cc9a308baf9797c97b9/P1/wiki/paginaprincipal.PNG)
+![](https://github.com/ivanmiguelmolinero/2020-2021-LTAW-Practicas/blob/c381bf5757d3b8bc66e9e4e123cc5ff6e6c025bc/P2/wiki/paginaprincipal.PNG)
 
 ## Índice
 
