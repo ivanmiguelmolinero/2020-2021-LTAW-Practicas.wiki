@@ -6,7 +6,7 @@
 
 * [Star Shop](#star-shop-ahora-puedes-realizar-pedidos)
 * [Puesta en marcha](#Puesta-en-marcha)
-* [Funcionamiento](#Funcionamiento)
+* [Novedades respecto a la práctica 1](#novedades-respecto-a-la-pr%C3%A1ctica-1)
 * [Extras](#Extras)
 * [Aclaraciones](#Aclaraciones)
 * [Autor](#Autor)
