@@ -2,7 +2,9 @@
 
 ![](https://github.com/ivanmiguelmolinero/2020-2021-LTAW-Practicas/blob/ebc8c5d609f14848bd631cc9a308baf9797c97b9/P1/wiki/paginaprincipal.PNG)
 
-* [Star Shop](#Star-Shop-Tu-tienda-galáctica-de-confianza)
+## Índice
+
+* [Star Shop](#Pr%C3%A1ctica-2:-Interacci%C3%B3n-cliente-servidor#star-shop-ahora-puedes-realizar-pedidos)
 * [Puesta en marcha](#Puesta-en-marcha)
 * [Funcionamiento](#Funcionamiento)
 * [Extras](#Extras)
