@@ -14,7 +14,7 @@
 
 ## Puesta en marcha
 
-Para iniciar el servidor, basta con ejecutar la orden `node Chat_server.js` en un terminal situado en la carpeta P3 y acceder a _localhost:8080/chat_client_ (también sirve 127.0.0.1:8080) en un navegador (o varios) y empezar a chatear. Se entiende, por tanto, que el servidor está escuchando en el puerto 8080.
+Para iniciar el servidor, basta con ejecutar la orden `node Chat_server.js` en un terminal situado en la carpeta P3 y acceder a _localhost:8080/chat_client.html_ (también sirve _127.0.0.1:8080/chat_client.html_ o ignorar el _chat_client.html_) en un navegador (o varios) y empezar a chatear. Se entiende, por tanto, que el servidor está escuchando en el puerto 8080.
 
 ## Funcionamiento
 
