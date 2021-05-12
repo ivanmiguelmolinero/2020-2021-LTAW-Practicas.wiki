@@ -4,7 +4,7 @@
 
 ## Índice
 
-* [Home Star Chat](#Home-Star-Chat-(Server))
+* [Home Star Chat](#Home-Star-Chat-Server)
 * [Puesta en marcha](#Puesta-en-marcha)
 * [Funcionamiento](#Funcionamiento)
 * [Extras](#Extras)
