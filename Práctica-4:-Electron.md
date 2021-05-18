@@ -14,7 +14,7 @@
 
 ## Puesta en marcha
 
-Para iniciar el servidor, basta con ejecutar la orden `npm start` en un terminal situado en la carpeta P4 y acceder a _localhost:8080/chat_client.html_ (también sirve _127.0.0.1:8080/chat_client.html_ o ignorar el _chat_client.html_ o incluso acceder mediante el código QR o la dirección indicada por la interfaz gráfica) en un navegador (o varios) y empezar a chatear. Se entiende, por tanto, que el servidor está escuchando en el puerto 8080.
+En este caso, lo primero de todo es acceder al fichero _package.json_ e instalar los paquetes indicados en el campo _dependencies_ con el comando `npm i [nombre del paquete]`. Para iniciar el servidor, basta con ejecutar la orden `npm start` en un terminal situado en la carpeta P4 y acceder a _localhost:8080/chat_client.html_ (también sirve _127.0.0.1:8080/chat_client.html_ o ignorar el _chat_client.html_ o incluso acceder mediante el código QR o la dirección indicada por la interfaz gráfica) en un navegador (o varios) y empezar a chatear. Se entiende, por tanto, que el servidor está escuchando en el puerto 8080.
 
 ## Funcionamiento
 
